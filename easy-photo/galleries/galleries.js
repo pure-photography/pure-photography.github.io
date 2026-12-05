@@ -288,8 +288,7 @@
       if (!g) { announce('Gallery not found.', 'assertive'); return; }
       currentGallery = g;
       galleryTitle.textContent = g.title;
-      galleryMeta.textContent = (g.clientName ? 'Client: ' + g.clientName + '. ' : '') +
-        'Created ' + fmtDate(g.createdAt) + '.';
+      galleryMeta.textContent = g.clientName ? 'Client: ' + g.clientName + '.' : '';
       galleryPrivacy.textContent = g.isPrivate ? '✓ Private — link only' : 'Open link';
       galleryPrivacy.setAttribute('data-tone', g.isPrivate ? 'success' : 'warning');
       shareLinkInput.value = galleryLink(g.slug, 'full');

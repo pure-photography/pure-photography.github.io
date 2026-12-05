@@ -64,7 +64,7 @@ window.EASY_PHOTO_MARY_GALLERIES = {
       ]
     },
     {
-      "title": "Baby dedication — Kieran Gage Johnson, Hillcrest Baptist Church, October 25, 2026",
+      "title": "Baby dedication — Kieran Gage Johnson, Hillcrest Baptist Church",
       "slug": "baby-dedication-kieran-gage-johnson",
       "photos": [
         {
